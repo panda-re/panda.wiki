@@ -10,7 +10,7 @@ advantage of the total system control emulation can have over a guest". Plugins 
 The TCG plugin system is currently maintained by Alex Bennée. The design and APIs are documented in [docs/devel/tcg-plugins.rst](https://qemu.readthedocs.io/en/latest/devel/tcg-plugins.html).
 
 ### Building Plugins
-Configure QEMU with ```./configure --enable-plugins``` then build the emulator with `make`.
+Configure QEMU with ```./configure --enable-plugins``` (protip: for faster testing use `../configure --enable-plugins --target-list=x86_64-softmmu --disable-docs`) then build the emulator with `make`.
 
 In-tree plugins live in `contrib/plugins/`. Running ```make plugins``` will build all the plugins listed in the `NAMES` variable defined in `contrib/plugins/Makefile`. Out of tree plugins can be also be built against the TCG Plugin APIs.
 
